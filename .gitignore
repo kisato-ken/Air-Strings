@@ -1,5 +1,7 @@
-old/
-air-strings/
+# Local only
 .claude/
 .netlify/
+node_modules/
+air-strings/
+old/
 DESIGN.md

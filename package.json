@@ -1,0 +1,14 @@
+{
+  "name": "air-strings",
+  "version": "1.0.0",
+  "description": "A hand-tracked string instrument that runs in the browser",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://air-strings-0xg8.netlify.app",
+  "repository": "github:kisato-ken/Air-Strings",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "test": "node --test"
+  }
+}
